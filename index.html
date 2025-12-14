@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yeti — The Himalayan Kitchen (GK-2) | Authentic Nepali, Tibetan & Himalayan Food</title>
+    <meta name="description" content="Experience the real flavours of the Eastern Himalayas in Greater Kailash 2 — momos, thukpa, thakali thalis & regional specials in a warm, Himalayan-inspired setting." />
+    <link rel="canonical" href="https://yetithehimalayankitchen.com/yeti-gk2/" />
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              yeti: {
+                saffron: '#c2410c', // deep orange-700
+                umber: '#78350f', // amber-900
+                moss: '#3f6212', // lime-800
+                beige: '#f5f5f4', // stone-100
+                dark: '#1c1917', // stone-900
+              }
+            },
+            fontFamily: {
+              serif: ['Merriweather', 'serif'],
+              sans: ['Inter', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Yeti — The Himalayan Kitchen",
+      "image": "https://picsum.photos/1200/600",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "M-5, 2nd Floor, M Block Market, Greater Kailash-2",
+        "addressLocality": "New Delhi",
+        "postalCode": "110048",
+        "addressCountry": "IN"
+      },
+      "telephone": "+91-92114-81648",
+      "servesCuisine": ["Nepali", "Tibetan", "Himalayan", "Bhutanese"],
+      "priceRange": "$$",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "12:00",
+          "closes": "23:00"
+        }
+      ],
+      "menu": "https://yetithehimalayankitchen.com/gk-2-food-menu/",
+      "acceptsReservations": "true"
+    }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body class="bg-stone-50 text-stone-800 antialiased">
+    <div id="root"></div>
+  </body>
+</html>
